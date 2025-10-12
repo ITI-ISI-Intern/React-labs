@@ -1,0 +1,93 @@
+/* Overall Body Styles */
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #fafafa;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  align-items: center;
+}
+
+/* Container for all pages */
+.page-container {
+  background-color: #ffffff;
+  max-width: 420px;
+  width: 100%;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+/* Headings Styles */
+h2, h3, h4 {
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: #333;
+  text-align: center;
+}
+
+/* Form Inputs */
+input[type="text"], input[type="password"] {
+  width: 100%;
+  padding: 0.65rem 1rem;
+  margin-bottom: 1.2rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input[type="text"]:focus, input[type="password"]:focus {
+  border-color: #66afe9;
+  box-shadow: 0 0 8px rgba(102, 175, 233, 0.6);
+}
+
+/* Buttons Styles */
+button {
+  width: 100%;
+  padding: 0.75rem 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background-color: #5c67f2;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #4a54e1;
+}
+
+/* User list styling */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 1.5rem;
+}
+
+li a {
+  display: block;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #eee;
+  text-decoration: none;
+  color: #444;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+li a:hover {
+  background-color: #f2f2f2;
+  color: #222;
+}
+
+/* Responsive for small screens */
+@media(max-width: 500px) {
+  .page-container {
+    padding: 1.5rem;
+    margin: 1rem;
+  }
+}
